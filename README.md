@@ -89,13 +89,7 @@ public class Ruan {
 
 ---
 
-## 🚀 Projetos em destaque
-
-🔹 **DeskOps** — Sistema desktop em Java com interface gráfica usando Swing.
-
-🔹 **Projetos Java** — Exercícios e aplicações para praticar orientação a objetos, Collections e boas práticas.
-
-🔹 **Banco de dados** — Estudos práticos de SQL, MySQL, PostgreSQL e MongoDB, explorando bancos relacionais e NoSQL.
+## 🚀 Projetos em destaque.
 
 > Os projetos serão adicionados conforme meu desenvolvimento e evolução.
 

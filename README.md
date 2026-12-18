@@ -91,7 +91,7 @@ public class Ruan {
 
 ## 🚀 Projetos em destaque.
 
-<h2>📦 StockFlow </h2>
+<h3>📦 StockFlow </h3>
 
 > Os projetos serão adicionados conforme meu desenvolvimento e evolução.
 
